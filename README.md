@@ -2,7 +2,7 @@
 
 A terminal-based vaccinate manager.
 
-This was a project made for the IAED (Introdução aos Algoritmos e Estruturas de Dados / Intro to Data Structures and Algorithms) class at IST.
+This was a project made for the IAED (Introdução aos Algoritmos e Estruturas de Dados / Introduction to Data Structures and Algorithms) class at IST.
 
 ## How to use
 
